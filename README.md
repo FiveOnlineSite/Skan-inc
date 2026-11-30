@@ -79,4 +79,6 @@ composer install --no-dev --optimize-autoloader
 
 Then configure SMTP through environment variables or the ignored local configuration file, and point the web server at the project root.
 
+The included `.htaccess` requires Apache's `mod_headers` and `mod_rewrite` modules. It adds the site's security headers and redirects non-local requests to the canonical `https://www.skaninc.com` origin. Ensure the production virtual host allows `.htaccess` overrides (`AllowOverride FileInfo`) and has a valid TLS certificate before exposing the HTTP endpoint. If TLS terminates at a reverse proxy or CDN, configure the HTTPS/canonical-host redirect there and disable the redirect block at the origin to avoid redirect loops.
+
 Never commit passwords, API keys, or production credentials.

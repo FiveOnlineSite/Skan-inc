@@ -195,6 +195,8 @@ $showBreadcrumbs = $currentPage !== 'index.php';
   }
   </script>
   <link rel="icon" type="image/png" href="<?php echo SITE_ROOT; ?>/images/products/glass-logo.png">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N62ZFLZH"></script>
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
