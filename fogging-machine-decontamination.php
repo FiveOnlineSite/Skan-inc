@@ -173,8 +173,7 @@ $comparisonRows = [
   <div class="product-intro-inner animate-on-scroll">
     <h2>What is Fogging Machine & Decontamination</h2>
     <p>Fogging Machine or Fumigation machine are equipment that are used to eradicate, germs, pests and other harmful
-      foreign materials which cause problems to human habitation. This machine is used by people who work in disaster
-      response, crime scenes, clean up industries, food industries, laboratories and much more. It finds prominent usage
+      foreign materials which cause problems to human habitation. This machine is used by people who work in clean up industries, food industries, laboratories and much more. It finds prominent usage
       where the working area needs to be sanitized and hygiene needs to be maintained regularly.<br>
       We at Skan Inc., provide different varieties of best in class quality and affordable cleaning and sanitizing
       machines, which you can choose based on your requirements. As a result, we are one of the trusted suppliers to

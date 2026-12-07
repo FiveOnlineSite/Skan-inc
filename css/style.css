@@ -3323,6 +3323,12 @@ section.fogging-page-section,
   visibility: visible;
 }
 
+#scrollToTopBtn svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
 .whatsapp-float {
   position: fixed;
   right: 20px;
@@ -3345,6 +3351,12 @@ section.fogging-page-section,
 
 .whatsapp-float.with-scroll-to-top {
   bottom: 77px;
+}
+
+.whatsapp-float svg {
+  width: 27px;
+  height: 27px;
+  display: block;
 }
 
 /* Keep WhatsApp clear of the scroll control, including when a cached script is in use. */
