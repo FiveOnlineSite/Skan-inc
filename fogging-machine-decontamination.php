@@ -172,14 +172,12 @@ $comparisonRows = [
 <section class="product-intro fogging-page-section">
   <div class="product-intro-inner animate-on-scroll">
     <h2>What is Fogging Machine & Decontamination</h2>
-    <p>Fogging Machine or Fumigation machine are equipment that are used to eradicate, germs, pests and other harmful
-      foreign materials which cause problems to human habitation. This machine is used by people who work in clean up industries, food industries, laboratories and much more. It finds prominent usage
-      where the working area needs to be sanitized and hygiene needs to be maintained regularly.<br>
-      We at Skan Inc., provide different varieties of best in class quality and affordable cleaning and sanitizing
-      machines, which you can choose based on your requirements. As a result, we are one of the trusted suppliers to
-      renowned health facilities in Mumbai. <br>
-      Skan Inc. supplies disinfectants and chemicals sourced from manufacturers, who manufacture in WHO GMP/GLP
-      certified TM facilities using carefully selected raw materials imported from accredited global vendors.</p>
+    <p>Fogging and fumigation machines are designed to disperse fine mists, fogs, or vapours of disinfectants, sanitizers, and pesticides across indoor and outdoor spaces. They are widely used for pest control, vector management, and microbial disinfection. These machines play a vital role across various industries where regular sanitization, effective contamination control, and high standards of hygiene are essential.<br>
+    These machines are widely used in healthcare, pharmaceuticals, laboratories, animal husbandry, hatcheries, warehouses, transport facilities, food and beverage industries, public health, agriculture, and greenhouses for sanitization, contamination control, and pest management.<br>
+
+At Skan Inc., we offer best-in-class, affordable cleaning and sanitizing machines tailored to diverse industry requirements, making us a trusted supplier to renowned healthcare facilities in Mumbai.<br>
+
+We also supply disinfectants and chemicals sourced from manufacturers operating in WHO-GMP/GLP-certified facilities, using carefully selected raw materials from accredited global vendors.</p>
   </div>
 </section>
 
