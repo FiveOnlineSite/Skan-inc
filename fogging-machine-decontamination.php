@@ -173,6 +173,8 @@ $comparisonRows = [
   <div class="product-intro-inner animate-on-scroll">
     <h2>What is Fogging Machine & Decontamination</h2>
     <p>Fogging and fumigation machines are designed to disperse fine mists, fogs, or vapours of disinfectants, sanitizers, and pesticides across indoor and outdoor spaces. They are widely used for pest control, vector management, and microbial disinfection. These machines play a vital role across various industries where regular sanitization, effective contamination control, and high standards of hygiene are essential.<br>
+    Food, Dairy & Beverage Facilities: Helps sanitize processing lines, storage areas, and production environments to maintain hygiene standards.<br>
+    Healthcare & Pharmaceuticals: Applied in hospitals, operating theaters, ICUs, clinics, laboratories, and pharmaceutical cleanrooms to reduce airborne and surface microbial loads.<br>
     These machines are widely used in healthcare, pharmaceuticals, laboratories, animal husbandry, hatcheries, warehouses, transport facilities, food and beverage industries, public health, agriculture, and greenhouses for sanitization, contamination control, and pest management.<br>
 
 At Skan Inc., we offer best-in-class, affordable cleaning and sanitizing machines tailored to diverse industry requirements, making us a trusted supplier to renowned healthcare facilities in Mumbai.<br>
